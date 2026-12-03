@@ -1,0 +1,11 @@
+fund_id,manager_id,manager,fund_name,currency,vintage,strategy,region,commitment,lp_ownership,first_close
+F01,M01,Alder Ridge Capital,Alder Ridge Europe III,EUR,2017,Buyout,Europe,200000000.0,0.111111,2017-01-01
+F02,M02,Kestrel Growth Partners,Kestrel Growth Fund II,USD,2019,Growth,North America,150000000.0,0.125,2019-01-01
+F03,M03,Granite Peak Capital,Granite Peak Partners V,USD,2018,Buyout,North America,300000000.0,0.1,2018-01-01
+F04,M04,Lanternfield Partners,Lanternfield Asia Fund III,USD,2020,Growth,Asia,200000000.0,0.133333,2020-01-01
+F05,M05,Copperleaf Equity,Copperleaf Capital Partners IV,USD,2016,Buyout,North America,250000000.0,0.1,2016-01-01
+F06,M06,Ironbark Capital,Ironbark Healthcare Fund II,USD,2021,Buyout,North America,200000000.0,0.142857,2021-01-01
+F07,M07,Saltmarsh Partners,Saltmarsh European Mid-Market II,EUR,2021,Buyout,Europe,150000000.0,0.166667,2021-01-01
+F08,M08,Tidewater Capital,Tidewater UK Fund VI,GBP,2019,Buyout,United Kingdom,120000000.0,0.109091,2019-01-01
+F09,M09,Marrowstone Partners,Marrowstone Japan Fund II,JPY,2022,Buyout,Japan,25000000000.0,0.166667,2022-01-01
+F10,M10,Quillfeather Ventures,Quillfeather Technology Growth I,USD,2023,Growth,Global,150000000.0,0.1875,2023-01-01

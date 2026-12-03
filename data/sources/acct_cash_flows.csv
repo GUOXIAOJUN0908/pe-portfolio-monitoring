@@ -1,0 +1,367 @@
+journal_id,fund_id,flow_type,category,description,value_date,booked_date,currency,amount_local,fx_rate,amount_usd
+JE-10001,F05,Capital call,Management fee,Management fee Q1 2016,2016-01-14,2016-01-15,USD,1093750.0,1.0,1093750.0
+JE-10002,F05,Capital call,Management fee,Management fee Q2 2016,2016-04-14,2016-04-15,USD,1093750.0,1.0,1093750.0
+JE-10003,F05,Capital call,Investment,Investment in Pemberton Networks Inc.,2016-05-17,2016-05-18,USD,15867103.31,1.0,15867103.31
+JE-10004,F05,Capital call,Management fee,Management fee Q3 2016,2016-07-14,2016-07-15,USD,1093750.0,1.0,1093750.0
+JE-10005,F05,Capital call,Management fee,Management fee Q4 2016,2016-10-13,2016-10-14,USD,1093750.0,1.0,1093750.0
+JE-10006,F01,Capital call,Management fee,Management fee Q1 2017,2017-01-12,2017-01-12,EUR,875000.0,1.14017359,997651.89
+JE-10007,F05,Capital call,Management fee,Management fee Q1 2017,2017-01-12,2017-01-13,USD,1093750.0,1.0,1093750.0
+JE-10008,F01,Capital call,Management fee,Management fee Q2 2017,2017-04-13,2017-04-13,EUR,875000.0,1.1594928,1014556.2
+JE-10009,F05,Capital call,Management fee,Management fee Q2 2017,2017-04-13,2017-04-14,USD,1093750.0,1.0,1093750.0
+JE-10010,F01,Capital call,Investment,Investment in Dewpoint Software S.p.A.,2017-05-10,2017-05-11,EUR,50151041.83,1.15303559,57825936.11
+JE-10011,F05,Capital call,Investment,Investment in Halcyon Data Systems Inc.,2017-06-09,2017-06-13,USD,51353277.72,1.0,51353277.72
+JE-10012,F01,Capital call,Management fee,Management fee Q3 2017,2017-07-13,2017-07-14,EUR,875000.0,1.17660005,1029525.04
+JE-10013,F05,Capital call,Management fee,Management fee Q3 2017,2017-07-13,2017-07-14,USD,1093750.0,1.0,1093750.0
+JE-10014,F01,Capital call,Management fee,Management fee Q4 2017,2017-10-12,2017-10-13,EUR,875000.0,1.16667073,1020836.89
+JE-10015,F05,Capital call,Management fee,Management fee Q4 2017,2017-10-12,2017-10-13,USD,1093750.0,1.0,1093750.0
+JE-10016,F05,Capital call,Investment,Investment in Elmstead Home Inc.,2017-12-29,2018-01-01,USD,35683900.81,1.0,35683900.81
+JE-10017,F03,Capital call,Management fee,Management fee Q1 2018,2018-01-12,2018-01-12,USD,1312500.0,1.0,1312500.0
+JE-10018,F01,Capital call,Management fee,Management fee Q1 2018,2018-01-12,2018-01-16,EUR,875000.0,1.15192248,1007932.17
+JE-10019,F05,Capital call,Management fee,Management fee Q1 2018,2018-01-12,2018-01-16,USD,1093750.0,1.0,1093750.0
+JE-10020,F01,Capital call,Investment,Investment in Greystone Coatings B.V.,2018-04-10,2018-04-11,EUR,37421308.66,1.10272674,41265477.71
+JE-10021,F03,Capital call,Management fee,Management fee Q2 2018,2018-04-12,2018-04-12,USD,1312500.0,1.0,1312500.0
+JE-10022,F01,Capital call,Management fee,Management fee Q2 2018,2018-04-12,2018-04-13,EUR,875000.0,1.11593318,976441.53
+JE-10023,F05,Capital call,Management fee,Management fee Q2 2018,2018-04-12,2018-04-16,USD,1093750.0,1.0,1093750.0
+JE-10024,F01,Capital call,Management fee,Management fee Q3 2018,2018-07-12,2018-07-12,EUR,875000.0,1.12766488,986706.77
+JE-10025,F03,Capital call,Management fee,Management fee Q3 2018,2018-07-12,2018-07-12,USD,1312500.0,1.0,1312500.0
+JE-10026,F05,Capital call,Management fee,Management fee Q3 2018,2018-07-12,2018-07-16,USD,1093750.0,1.0,1093750.0
+JE-10027,F05,Capital call,Investment,Investment in Wren Health Services Inc.,2018-08-08,2018-08-08,USD,14812533.97,1.0,14812533.97
+JE-10028,F03,Capital call,Investment,Investment in Oakhurst Wealth Inc.,2018-08-24,2018-08-24,USD,48017426.62,1.0,48017426.62
+JE-10029,F03,Capital call,Management fee,Management fee Q4 2018,2018-10-12,2018-10-12,USD,1312500.0,1.0,1312500.0
+JE-10030,F05,Capital call,Management fee,Management fee Q4 2018,2018-10-12,2018-10-15,USD,1093750.0,1.0,1093750.0
+JE-10031,F01,Capital call,Management fee,Management fee Q4 2018,2018-10-12,2018-10-16,EUR,875000.0,1.16265753,1017325.34
+JE-10032,F02,Capital call,Management fee,Management fee Q1 2019,2019-01-14,2019-01-14,USD,656250.0,1.0,656250.0
+JE-10033,F08,Capital call,Management fee,Management fee Q1 2019,2019-01-14,2019-01-14,GBP,525000.0,1.2265976,643963.74
+JE-10034,F03,Capital call,Management fee,Management fee Q1 2019,2019-01-14,2019-01-15,USD,1312500.0,1.0,1312500.0
+JE-10035,F05,Capital call,Management fee,Management fee Q1 2019,2019-01-14,2019-01-15,USD,1093750.0,1.0,1093750.0
+JE-10036,F01,Capital call,Management fee,Management fee Q1 2019,2019-01-14,2019-01-16,EUR,875000.0,1.09761133,960409.91
+JE-10037,F01,Capital call,Investment,Investment in Rowan Industrial Services S.p.A.,2019-02-25,2019-02-27,EUR,11697680.06,1.09086176,12760551.86
+JE-10038,F03,Capital call,Investment,Investment in Calder Logistics Inc.,2019-03-04,2019-03-04,USD,29830460.03,1.0,29830460.03
+JE-10039,F03,Capital call,Management fee,Management fee Q2 2019,2019-04-12,2019-04-12,USD,1312500.0,1.0,1312500.0
+JE-10040,F02,Capital call,Management fee,Management fee Q2 2019,2019-04-12,2019-04-15,USD,656250.0,1.0,656250.0
+JE-10041,F08,Capital call,Management fee,Management fee Q2 2019,2019-04-12,2019-04-15,GBP,525000.0,1.25032312,656419.64
+JE-10042,F01,Capital call,Management fee,Management fee Q2 2019,2019-04-12,2019-04-16,EUR,875000.0,1.12818794,987164.45
+JE-10043,F05,Capital call,Management fee,Management fee Q2 2019,2019-04-12,2019-04-16,USD,1093750.0,1.0,1093750.0
+JE-10044,F08,Capital call,Investment,Investment in Westbrook Medical Devices Ltd,2019-06-19,2019-06-20,GBP,6647456.36,1.261651,8386769.96
+JE-10045,F01,Capital call,Management fee,Management fee Q3 2019,2019-07-12,2019-07-12,EUR,875000.0,1.16238791,1017089.42
+JE-10046,F02,Capital call,Management fee,Management fee Q3 2019,2019-07-12,2019-07-12,USD,656250.0,1.0,656250.0
+JE-10047,F03,Capital call,Management fee,Management fee Q3 2019,2019-07-12,2019-07-12,USD,1312500.0,1.0,1312500.0
+JE-10048,F08,Capital call,Management fee,Management fee Q3 2019,2019-07-12,2019-07-15,GBP,525000.0,1.26882538,666133.32
+JE-10049,F05,Capital call,Management fee,Management fee Q3 2019,2019-07-12,2019-07-16,USD,1093750.0,1.0,1093750.0
+JE-10050,F05,Capital call,Investment,Investment in Moorland Care Homes Inc.,2019-07-24,2019-07-24,USD,54460546.85,1.0,54460546.85
+JE-10051,F02,Capital call,Investment,Investment in Rookwood Wealth Inc.,2019-09-13,2019-09-16,USD,13165844.11,1.0,13165844.11
+JE-10052,F01,Capital call,Investment,Investment in Alba Retail B.V.,2019-09-17,2019-09-17,EUR,25031464.48,1.17188217,29333926.91
+JE-10053,F05,Capital call,Management fee,Management fee Q4 2019,2019-10-14,2019-10-14,USD,1093750.0,1.0,1093750.0
+JE-10054,F08,Capital call,Management fee,Management fee Q4 2019,2019-10-14,2019-10-14,GBP,525000.0,1.33905312,703002.89
+JE-10055,F02,Capital call,Management fee,Management fee Q4 2019,2019-10-14,2019-10-15,USD,656250.0,1.0,656250.0
+JE-10056,F03,Capital call,Management fee,Management fee Q4 2019,2019-10-14,2019-10-15,USD,1312500.0,1.0,1312500.0
+JE-10057,F01,Capital call,Management fee,Management fee Q4 2019,2019-10-14,2019-10-16,EUR,875000.0,1.15118871,1007290.12
+JE-10058,F03,Capital call,Investment,Investment in Willowmere Care Homes Inc.,2019-11-18,2019-11-20,USD,11900864.96,1.0,11900864.96
+JE-10059,F02,Capital call,Management fee,Management fee Q1 2020,2020-01-14,2020-01-14,USD,656250.0,1.0,656250.0
+JE-10060,F03,Capital call,Management fee,Management fee Q1 2020,2020-01-14,2020-01-14,USD,1312500.0,1.0,1312500.0
+JE-10061,F04,Capital call,Management fee,Management fee Q1 2020,2020-01-14,2020-01-14,USD,875000.0,1.0,875000.0
+JE-10062,F01,Capital call,Management fee,Management fee Q1 2020,2020-01-14,2020-01-15,EUR,875000.0,1.10971348,970999.3
+JE-10063,F05,Capital call,Management fee,Management fee Q1 2020,2020-01-14,2020-01-15,USD,1093750.0,1.0,1093750.0
+JE-10064,F08,Capital call,Management fee,Management fee Q1 2020,2020-01-14,2020-01-15,GBP,525000.0,1.32674778,696542.58
+JE-10065,F08,Capital call,Investment,Investment in Eastwick Insurance Services Ltd,2020-04-10,2020-04-14,GBP,7703462.03,1.35593204,10445370.99
+JE-10066,F08,Capital call,Management fee,Management fee Q2 2020,2020-04-14,2020-04-14,GBP,525000.0,1.35601785,711909.37
+JE-10067,F01,Capital call,Management fee,Management fee Q2 2020,2020-04-14,2020-04-15,EUR,875000.0,1.13679819,994698.42
+JE-10068,F02,Capital call,Investment,Investment in Emberly Lending Inc.,2020-04-13,2020-04-15,USD,21909457.7,1.0,21909457.7
+JE-10069,F03,Capital call,Management fee,Management fee Q2 2020,2020-04-14,2020-04-15,USD,1312500.0,1.0,1312500.0
+JE-10070,F04,Capital call,Management fee,Management fee Q2 2020,2020-04-14,2020-04-15,USD,875000.0,1.0,875000.0
+JE-10071,F02,Capital call,Management fee,Management fee Q2 2020,2020-04-14,2020-04-16,USD,656250.0,1.0,656250.0
+JE-10072,F05,Capital call,Management fee,Management fee Q2 2020,2020-04-14,2020-04-16,USD,1093750.0,1.0,1093750.0
+JE-10073,F04,Capital call,Investment,Investment in Aster Industrial Services Pvt. Ltd.,2020-05-22,2020-05-22,USD,23907832.41,1.0,23907832.41
+JE-10074,F05,Capital call,Investment,Investment in Lumen Components Inc.,2020-06-03,2020-06-03,USD,40322637.34,1.0,40322637.34
+JE-10075,F04,Capital call,Management fee,Management fee Q3 2020,2020-07-14,2020-07-15,USD,875000.0,1.0,875000.0
+JE-10076,F01,Capital call,Management fee,Management fee Q3 2020,2020-07-14,2020-07-16,EUR,875000.0,1.16797252,1021975.96
+JE-10077,F02,Capital call,Management fee,Management fee Q3 2020,2020-07-14,2020-07-16,USD,656250.0,1.0,656250.0
+JE-10078,F03,Capital call,Management fee,Management fee Q3 2020,2020-07-14,2020-07-16,USD,1312500.0,1.0,1312500.0
+JE-10079,F05,Capital call,Management fee,Management fee Q3 2020,2020-07-14,2020-07-16,USD,1093750.0,1.0,1093750.0
+JE-10080,F08,Capital call,Management fee,Management fee Q3 2020,2020-07-14,2020-07-16,GBP,525000.0,1.34326335,705213.26
+JE-10081,F01,Capital call,Investment,Investment in Verity Data Systems GmbH,2020-09-18,2020-09-22,EUR,13453850.51,1.0784181,14508875.9
+JE-10082,F01,Capital call,Management fee,Management fee Q4 2020,2020-10-14,2020-10-15,EUR,875000.0,1.09102728,954648.87
+JE-10083,F03,Capital call,Management fee,Management fee Q4 2020,2020-10-14,2020-10-15,USD,1312500.0,1.0,1312500.0
+JE-10084,F02,Capital call,Management fee,Management fee Q4 2020,2020-10-14,2020-10-16,USD,656250.0,1.0,656250.0
+JE-10085,F03,Capital call,Investment,Investment in Sable Credit Inc.,2020-10-15,2020-10-16,USD,55653733.33,1.0,55653733.33
+JE-10086,F04,Capital call,Management fee,Management fee Q4 2020,2020-10-14,2020-10-16,USD,875000.0,1.0,875000.0
+JE-10087,F05,Capital call,Management fee,Management fee Q4 2020,2020-10-14,2020-10-16,USD,1093750.0,1.0,1093750.0
+JE-10088,F08,Capital call,Management fee,Management fee Q4 2020,2020-10-14,2020-10-16,GBP,525000.0,1.28581423,675052.47
+JE-10089,F05,Capital call,Management fee,Management fee Q1 2021,2021-01-14,2021-01-14,USD,664062.5,1.0,664062.5
+JE-10090,F06,Capital call,Management fee,Management fee Q1 2021,2021-01-14,2021-01-14,USD,875000.0,1.0,875000.0
+JE-10091,F01,Capital call,Investment,Investment in Ivorygate Pet Care S.p.A.,2021-01-15,2021-01-15,EUR,32244654.46,1.09677882,35365254.07
+JE-10092,F02,Capital call,Management fee,Management fee Q1 2021,2021-01-14,2021-01-15,USD,656250.0,1.0,656250.0
+JE-10093,F08,Capital call,Management fee,Management fee Q1 2021,2021-01-14,2021-01-15,GBP,525000.0,1.26458707,663908.21
+JE-10094,F01,Capital call,Management fee,Management fee Q1 2021,2021-01-14,2021-01-18,EUR,875000.0,1.09166617,955207.9
+JE-10095,F03,Capital call,Management fee,Management fee Q1 2021,2021-01-14,2021-01-18,USD,1312500.0,1.0,1312500.0
+JE-10096,F04,Capital call,Management fee,Management fee Q1 2021,2021-01-14,2021-01-18,USD,875000.0,1.0,875000.0
+JE-10097,F07,Capital call,Management fee,Management fee Q1 2021,2021-01-14,2021-01-18,EUR,656250.0,1.09166617,716405.92
+JE-10098,F02,Capital call,Investment,Investment in Corvid Foods Inc.,2021-03-03,2021-03-03,USD,12885526.21,1.0,12885526.21
+JE-10099,F08,Capital call,Investment,Investment in Northgate Wealth Ltd,2021-03-11,2021-03-12,GBP,26503942.69,1.27387937,33762825.82
+JE-10100,F07,Capital call,Investment,Investment in Foxglove Industrial Services B.V.,2021-04-12,2021-04-12,EUR,9241760.15,1.06763741,9866848.87
+JE-10101,F01,Capital call,Management fee,Management fee Q2 2021,2021-04-14,2021-04-14,EUR,875000.0,1.08068959,945603.39
+JE-10102,F05,Capital call,Management fee,Management fee Q2 2021,2021-04-14,2021-04-14,USD,664062.5,1.0,664062.5
+JE-10103,F06,Capital call,Management fee,Management fee Q2 2021,2021-04-14,2021-04-14,USD,875000.0,1.0,875000.0
+JE-10104,F07,Capital call,Management fee,Management fee Q2 2021,2021-04-14,2021-04-14,EUR,656250.0,1.08068959,709202.54
+JE-10105,F04,Capital call,Management fee,Management fee Q2 2021,2021-04-14,2021-04-15,USD,875000.0,1.0,875000.0
+JE-10106,F08,Capital call,Management fee,Management fee Q2 2021,2021-04-14,2021-04-15,GBP,525000.0,1.31399216,689845.88
+JE-10107,F02,Capital call,Management fee,Management fee Q2 2021,2021-04-14,2021-04-16,USD,656250.0,1.0,656250.0
+JE-10108,F03,Capital call,Management fee,Management fee Q2 2021,2021-04-14,2021-04-16,USD,1312500.0,1.0,1312500.0
+JE-10109,F04,Capital call,Investment,Investment in Tamarind Insurance Services Pvt. Ltd.,2021-06-28,2021-06-30,USD,20136479.42,1.0,20136479.42
+JE-10110,F02,Capital call,Investment,Investment in Umber Testing Inc.,2021-07-06,2021-07-08,USD,9080557.55,1.0,9080557.55
+JE-10111,F05,Capital call,Management fee,Management fee Q3 2021,2021-07-14,2021-07-14,USD,664062.5,1.0,664062.5
+JE-10112,F08,Capital call,Management fee,Management fee Q3 2021,2021-07-14,2021-07-14,GBP,525000.0,1.34123189,704146.74
+JE-10113,F04,Capital call,Management fee,Management fee Q3 2021,2021-07-14,2021-07-15,USD,875000.0,1.0,875000.0
+JE-10114,F01,Capital call,Management fee,Management fee Q3 2021,2021-07-14,2021-07-16,EUR,875000.0,1.0820911,946829.71
+JE-10115,F02,Capital call,Management fee,Management fee Q3 2021,2021-07-14,2021-07-16,USD,656250.0,1.0,656250.0
+JE-10116,F03,Capital call,Management fee,Management fee Q3 2021,2021-07-14,2021-07-16,USD,1312500.0,1.0,1312500.0
+JE-10117,F06,Capital call,Management fee,Management fee Q3 2021,2021-07-14,2021-07-16,USD,875000.0,1.0,875000.0
+JE-10118,F07,Capital call,Management fee,Management fee Q3 2021,2021-07-14,2021-07-16,EUR,656250.0,1.0820911,710122.28
+JE-10119,F06,Capital call,Investment,Investment in Galloway Vision Care Inc.,2021-07-15,2021-07-19,USD,39549025.42,1.0,39549025.42
+JE-10120,F03,Capital call,Investment,Investment in Harrowgate Labs Inc.,2021-07-29,2021-07-29,USD,83329662.85,1.0,83329662.85
+JE-10121,F05,Distribution,Exit proceeds,Sale of Pemberton Networks Inc.,2021-09-03,2021-09-06,USD,19758550.17,1.0,19758550.17
+JE-10122,F02,Capital call,Management fee,Management fee Q4 2021,2021-10-14,2021-10-14,USD,656250.0,1.0,656250.0
+JE-10123,F04,Capital call,Management fee,Management fee Q4 2021,2021-10-14,2021-10-14,USD,875000.0,1.0,875000.0
+JE-10124,F05,Capital call,Management fee,Management fee Q4 2021,2021-10-14,2021-10-14,USD,614477.8,1.0,614477.8
+JE-10125,F06,Capital call,Management fee,Management fee Q4 2021,2021-10-14,2021-10-14,USD,875000.0,1.0,875000.0
+JE-10126,F07,Capital call,Management fee,Management fee Q4 2021,2021-10-14,2021-10-15,EUR,656250.0,1.1330327,743552.71
+JE-10127,F01,Capital call,Management fee,Management fee Q4 2021,2021-10-14,2021-10-18,EUR,875000.0,1.1330327,991403.61
+JE-10128,F03,Capital call,Management fee,Management fee Q4 2021,2021-10-14,2021-10-18,USD,1312500.0,1.0,1312500.0
+JE-10129,F08,Capital call,Management fee,Management fee Q4 2021,2021-10-14,2021-10-18,GBP,525000.0,1.3454813,706377.68
+JE-10130,F08,Capital call,Investment,Investment in Thornbury Packaging Ltd,2021-11-02,2021-11-04,GBP,15019248.66,1.33981059,20122948.41
+JE-10131,F04,Capital call,Investment,Investment in Zephyr Wealth JSC,2021-12-06,2021-12-06,USD,43390156.59,1.0,43390156.59
+JE-10132,F01,Capital call,Management fee,Management fee Q1 2022,2022-01-13,2022-01-13,EUR,531250.0,1.09568218,582081.16
+JE-10133,F03,Capital call,Management fee,Management fee Q1 2022,2022-01-13,2022-01-13,USD,1312500.0,1.0,1312500.0
+JE-10134,F04,Capital call,Management fee,Management fee Q1 2022,2022-01-13,2022-01-13,USD,875000.0,1.0,875000.0
+JE-10135,F05,Capital call,Management fee,Management fee Q1 2022,2022-01-13,2022-01-13,USD,614477.8,1.0,614477.8
+JE-10136,F06,Capital call,Management fee,Management fee Q1 2022,2022-01-13,2022-01-13,USD,875000.0,1.0,875000.0
+JE-10137,F08,Capital call,Management fee,Management fee Q1 2022,2022-01-13,2022-01-13,GBP,525000.0,1.27721632,670538.57
+JE-10138,F02,Capital call,Management fee,Management fee Q1 2022,2022-01-13,2022-01-17,USD,656250.0,1.0,656250.0
+JE-10139,F07,Capital call,Management fee,Management fee Q1 2022,2022-01-13,2022-01-17,EUR,656250.0,1.09568218,719041.43
+JE-10140,F09,Capital call,Management fee,Management fee Q1 2022,2022-01-13,2022-01-17,JPY,109375000.0,0.0066335,725539.06
+JE-10141,F06,Capital call,Investment,Investment in Brightwater Clinics Inc.,2022-02-16,2022-02-18,USD,24319408.73,1.0,24319408.73
+JE-10142,F03,Capital call,Investment,Investment in Meridian Pet Care Inc.,2022-03-01,2022-03-01,USD,26267852.22,1.0,26267852.22
+JE-10143,F05,Distribution,Exit proceeds,Sale of Elmstead Home Inc.,2022-03-07,2022-03-08,USD,57715792.34,1.0,57715792.34
+JE-10144,F07,Capital call,Investment,Investment in Dunmore Diagnostics S.L.,2022-04-11,2022-04-11,EUR,39637628.27,1.11797516,44313883.81
+JE-10145,F02,Capital call,Management fee,Management fee Q2 2022,2022-04-14,2022-04-14,USD,656250.0,1.0,656250.0
+JE-10146,F03,Capital call,Management fee,Management fee Q2 2022,2022-04-14,2022-04-14,USD,1312500.0,1.0,1312500.0
+JE-10147,F05,Capital call,Management fee,Management fee Q2 2022,2022-04-14,2022-04-14,USD,502965.61,1.0,502965.61
+JE-10148,F07,Capital call,Management fee,Management fee Q2 2022,2022-04-14,2022-04-14,EUR,656250.0,1.10657036,726186.8
+JE-10149,F08,Capital call,Management fee,Management fee Q2 2022,2022-04-14,2022-04-14,GBP,525000.0,1.28071544,672375.61
+JE-10150,F01,Capital call,Management fee,Management fee Q2 2022,2022-04-14,2022-04-15,EUR,531250.0,1.10657036,587865.5
+JE-10151,F09,Capital call,Management fee,Management fee Q2 2022,2022-04-14,2022-04-15,JPY,109375000.0,0.00674562,737802.19
+JE-10152,F04,Capital call,Management fee,Management fee Q2 2022,2022-04-14,2022-04-18,USD,875000.0,1.0,875000.0
+JE-10153,F06,Capital call,Management fee,Management fee Q2 2022,2022-04-14,2022-04-18,USD,875000.0,1.0,875000.0
+JE-10154,F08,Capital call,Investment,Investment in Glenmore Care Homes Ltd,2022-04-14,2022-04-18,GBP,17788452.33,1.28071544,22781945.55
+JE-10155,F02,Capital call,Investment,Investment in Ashgrove Analytics Inc.,2022-04-29,2022-04-29,USD,36169751.57,1.0,36169751.57
+JE-10156,F09,Capital call,Investment,Investment in Kestwick Engineering K.K.,2022-05-10,2022-05-10,JPY,4137545291.61,0.00669486,27700286.47
+JE-10157,F08,Capital call,Management fee,Management fee Q3 2022,2022-07-14,2022-07-14,GBP,525000.0,1.28332994,673748.22
+JE-10158,F01,Capital call,Management fee,Management fee Q3 2022,2022-07-14,2022-07-15,EUR,531250.0,1.065141,565856.16
+JE-10159,F02,Capital call,Management fee,Management fee Q3 2022,2022-07-14,2022-07-15,USD,656250.0,1.0,656250.0
+JE-10160,F05,Capital call,Management fee,Management fee Q3 2022,2022-07-14,2022-07-15,USD,502965.61,1.0,502965.61
+JE-10161,F09,Capital call,Management fee,Management fee Q3 2022,2022-07-14,2022-07-15,JPY,109375000.0,0.00686089,750409.84
+JE-10162,F03,Capital call,Management fee,Management fee Q3 2022,2022-07-14,2022-07-18,USD,1312500.0,1.0,1312500.0
+JE-10163,F04,Capital call,Management fee,Management fee Q3 2022,2022-07-14,2022-07-18,USD,875000.0,1.0,875000.0
+JE-10164,F06,Capital call,Management fee,Management fee Q3 2022,2022-07-14,2022-07-18,USD,875000.0,1.0,875000.0
+JE-10165,F07,Capital call,Management fee,Management fee Q3 2022,2022-07-14,2022-07-18,EUR,656250.0,1.065141,698998.78
+JE-10166,F01,Distribution,Exit proceeds,Sale of Greystone Coatings B.V.,2022-07-22,2022-07-26,EUR,61191445.78,1.08762958,66553626.47
+JE-10167,F01,Capital call,Management fee,Management fee Q4 2022,2022-10-13,2022-10-13,EUR,414308.41,1.04928145,434726.13
+JE-10168,F02,Capital call,Management fee,Management fee Q4 2022,2022-10-13,2022-10-13,USD,656250.0,1.0,656250.0
+JE-10169,F03,Capital call,Management fee,Management fee Q4 2022,2022-10-13,2022-10-13,USD,1312500.0,1.0,1312500.0
+JE-10170,F06,Capital call,Management fee,Management fee Q4 2022,2022-10-13,2022-10-14,USD,875000.0,1.0,875000.0
+JE-10171,F07,Capital call,Management fee,Management fee Q4 2022,2022-10-13,2022-10-14,EUR,656250.0,1.04928145,688590.95
+JE-10172,F08,Capital call,Management fee,Management fee Q4 2022,2022-10-13,2022-10-14,GBP,525000.0,1.30089502,682969.89
+JE-10173,F09,Capital call,Management fee,Management fee Q4 2022,2022-10-13,2022-10-14,JPY,109375000.0,0.00684628,748811.88
+JE-10174,F04,Capital call,Management fee,Management fee Q4 2022,2022-10-13,2022-10-17,USD,875000.0,1.0,875000.0
+JE-10175,F05,Capital call,Management fee,Management fee Q4 2022,2022-10-13,2022-10-17,USD,502965.61,1.0,502965.61
+JE-10176,F07,Capital call,Investment,Investment in Larkspur Brands SAS,2022-10-21,2022-10-21,EUR,14231763.16,1.04858172,14923166.69
+JE-10177,F06,Capital call,Investment,Investment in Bramble Medical Devices Inc.,2022-10-24,2022-10-24,USD,30017184.27,1.0,30017184.27
+JE-10178,F04,Capital call,Investment,Investment in Oriel Components Sdn. Bhd.,2022-12-14,2022-12-15,USD,19462701.05,1.0,19462701.05
+JE-10179,F04,Capital call,Management fee,Management fee Q1 2023,2023-01-12,2023-01-12,USD,875000.0,1.0,875000.0
+JE-10180,F08,Capital call,Management fee,Management fee Q1 2023,2023-01-12,2023-01-12,GBP,525000.0,1.29766682,681275.08
+JE-10181,F02,Capital call,Management fee,Management fee Q1 2023,2023-01-12,2023-01-13,USD,656250.0,1.0,656250.0
+JE-10182,F06,Capital call,Management fee,Management fee Q1 2023,2023-01-12,2023-01-13,USD,875000.0,1.0,875000.0
+JE-10183,F07,Capital call,Management fee,Management fee Q1 2023,2023-01-12,2023-01-13,EUR,656250.0,1.04375374,684963.39
+JE-10184,F09,Capital call,Management fee,Management fee Q1 2023,2023-01-12,2023-01-13,JPY,109375000.0,0.00666606,729100.31
+JE-10185,F01,Capital call,Management fee,Management fee Q1 2023,2023-01-12,2023-01-16,EUR,414308.41,1.04375374,432435.95
+JE-10186,F03,Capital call,Management fee,Management fee Q1 2023,2023-01-12,2023-01-16,USD,796875.0,1.0,796875.0
+JE-10187,F05,Capital call,Management fee,Management fee Q1 2023,2023-01-12,2023-01-16,USD,502965.61,1.0,502965.61
+JE-10188,F10,Capital call,Management fee,Management fee Q1 2023,2023-01-12,2023-01-16,USD,656250.0,1.0,656250.0
+JE-10189,F02,Capital call,Investment,Investment in Silverbirch Health Services Inc.,2023-02-21,2023-02-22,USD,34288862.87,1.0,34288862.87
+JE-10190,F03,Capital call,Management fee,Management fee Q2 2023,2023-04-13,2023-04-13,USD,796875.0,1.0,796875.0
+JE-10191,F05,Capital call,Management fee,Management fee Q2 2023,2023-04-13,2023-04-13,USD,502965.61,1.0,502965.61
+JE-10192,F08,Capital call,Management fee,Management fee Q2 2023,2023-04-13,2023-04-13,GBP,525000.0,1.32350995,694842.72
+JE-10193,F04,Capital call,Management fee,Management fee Q2 2023,2023-04-13,2023-04-14,USD,875000.0,1.0,875000.0
+JE-10194,F06,Capital call,Management fee,Management fee Q2 2023,2023-04-13,2023-04-14,USD,875000.0,1.0,875000.0
+JE-10195,F07,Capital call,Management fee,Management fee Q2 2023,2023-04-13,2023-04-14,EUR,656250.0,1.08874487,714488.82
+JE-10196,F01,Capital call,Management fee,Management fee Q2 2023,2023-04-13,2023-04-17,EUR,414308.41,1.08874487,451076.16
+JE-10197,F02,Capital call,Management fee,Management fee Q2 2023,2023-04-13,2023-04-17,USD,656250.0,1.0,656250.0
+JE-10198,F09,Capital call,Management fee,Management fee Q2 2023,2023-04-13,2023-04-17,JPY,109375000.0,0.00743198,812872.81
+JE-10199,F10,Capital call,Investment,Investment in Fernhill Robotics Ltd,2023-04-14,2023-04-17,USD,19952546.4,1.0,19952546.4
+JE-10200,F10,Capital call,Management fee,Management fee Q2 2023,2023-04-13,2023-04-17,USD,656250.0,1.0,656250.0
+JE-10201,F01,Distribution,Exit proceeds,Sale of Dewpoint Software S.p.A.,2023-04-26,2023-04-26,EUR,232459331.76,1.10059504,255843587.54
+JE-10202,F08,Capital call,Investment,Investment in Tern Fund Services Ltd,2023-05-31,2023-05-31,GBP,28337437.93,1.34361739,38074674.39
+JE-10203,F05,Distribution,Exit proceeds,Sale of Wren Health Services Inc.,2023-06-01,2023-06-01,USD,17093786.19,1.0,17093786.19
+JE-10204,F09,Capital call,Investment,Investment in Hollins Networks K.K.,2023-06-16,2023-06-16,JPY,928036057.83,0.00745975,6922916.98
+JE-10205,F06,Capital call,Investment,Investment in Driftwood Diagnostics Inc.,2023-07-04,2023-07-04,USD,54269690.41,1.0,54269690.41
+JE-10206,F01,Capital call,Management fee,Management fee Q3 2023,2023-07-13,2023-07-13,EUR,257586.4,1.15812374,298316.92
+JE-10207,F03,Capital call,Management fee,Management fee Q3 2023,2023-07-13,2023-07-13,USD,796875.0,1.0,796875.0
+JE-10208,F05,Capital call,Management fee,Management fee Q3 2023,2023-07-13,2023-07-13,USD,456676.44,1.0,456676.44
+JE-10209,F08,Capital call,Management fee,Management fee Q3 2023,2023-07-13,2023-07-13,GBP,525000.0,1.33915779,703057.84
+JE-10210,F02,Capital call,Management fee,Management fee Q3 2023,2023-07-13,2023-07-14,USD,656250.0,1.0,656250.0
+JE-10211,F07,Capital call,Management fee,Management fee Q3 2023,2023-07-13,2023-07-14,EUR,656250.0,1.15812374,760018.7
+JE-10212,F04,Capital call,Management fee,Management fee Q3 2023,2023-07-13,2023-07-17,USD,875000.0,1.0,875000.0
+JE-10213,F06,Capital call,Management fee,Management fee Q3 2023,2023-07-13,2023-07-17,USD,875000.0,1.0,875000.0
+JE-10214,F09,Capital call,Management fee,Management fee Q3 2023,2023-07-13,2023-07-17,JPY,109375000.0,0.00743495,813197.66
+JE-10215,F10,Capital call,Management fee,Management fee Q3 2023,2023-07-13,2023-07-17,USD,656250.0,1.0,656250.0
+JE-10216,F04,Capital call,Investment,Investment in Saltire Brokerage Sdn. Bhd.,2023-08-11,2023-08-15,USD,23211926.25,1.0,23211926.25
+JE-10217,F03,Capital call,Management fee,Management fee Q4 2023,2023-10-12,2023-10-12,USD,796875.0,1.0,796875.0
+JE-10218,F04,Capital call,Management fee,Management fee Q4 2023,2023-10-12,2023-10-12,USD,875000.0,1.0,875000.0
+JE-10219,F09,Capital call,Management fee,Management fee Q4 2023,2023-10-12,2023-10-12,JPY,109375000.0,0.00711924,778666.88
+JE-10220,F10,Capital call,Management fee,Management fee Q4 2023,2023-10-12,2023-10-12,USD,656250.0,1.0,656250.0
+JE-10221,F01,Capital call,Management fee,Management fee Q4 2023,2023-10-12,2023-10-13,EUR,257586.4,1.17515714,302704.5
+JE-10222,F05,Capital call,Management fee,Management fee Q4 2023,2023-10-12,2023-10-13,USD,456676.44,1.0,456676.44
+JE-10223,F07,Capital call,Management fee,Management fee Q4 2023,2023-10-12,2023-10-13,EUR,656250.0,1.17515714,771196.87
+JE-10224,F02,Capital call,Management fee,Management fee Q4 2023,2023-10-12,2023-10-16,USD,656250.0,1.0,656250.0
+JE-10225,F06,Capital call,Management fee,Management fee Q4 2023,2023-10-12,2023-10-16,USD,875000.0,1.0,875000.0
+JE-10226,F08,Capital call,Management fee,Management fee Q4 2023,2023-10-12,2023-10-16,GBP,525000.0,1.30015325,682580.46
+JE-10227,F07,Capital call,Investment,Investment in Jadestone Remittance S.p.A.,2023-10-13,2023-10-17,EUR,42388842.94,1.17585021,49842929.87
+JE-10228,F09,Capital call,Investment,Investment in Coralline Dental Group K.K.,2023-12-08,2023-12-11,JPY,3534394884.24,0.00705657,24940704.91
+JE-10229,F01,Capital call,Management fee,Management fee Q1 2024,2024-01-12,2024-01-12,EUR,257586.4,1.1276962,290479.2
+JE-10230,F08,Capital call,Management fee,Management fee Q1 2024,2024-01-12,2024-01-12,GBP,318750.0,1.29577354,413027.82
+JE-10231,F09,Capital call,Management fee,Management fee Q1 2024,2024-01-12,2024-01-12,JPY,109375000.0,0.00655459,716908.28
+JE-10232,F02,Capital call,Management fee,Management fee Q1 2024,2024-01-12,2024-01-15,USD,398437.5,1.0,398437.5
+JE-10233,F03,Capital call,Management fee,Management fee Q1 2024,2024-01-12,2024-01-15,USD,796875.0,1.0,796875.0
+JE-10234,F04,Capital call,Management fee,Management fee Q1 2024,2024-01-12,2024-01-15,USD,875000.0,1.0,875000.0
+JE-10235,F05,Capital call,Management fee,Management fee Q1 2024,2024-01-12,2024-01-15,USD,456676.44,1.0,456676.44
+JE-10236,F06,Capital call,Management fee,Management fee Q1 2024,2024-01-12,2024-01-15,USD,875000.0,1.0,875000.0
+JE-10237,F07,Capital call,Management fee,Management fee Q1 2024,2024-01-12,2024-01-16,EUR,656250.0,1.1276962,740050.63
+JE-10238,F10,Capital call,Management fee,Management fee Q1 2024,2024-01-12,2024-01-16,USD,656250.0,1.0,656250.0
+JE-10239,F04,Capital call,Investment,Investment in Valecrest Software Pte. Ltd.,2024-01-31,2024-02-01,USD,39890904.28,1.0,39890904.28
+JE-10240,F10,Capital call,Investment,Investment in Marlow Data Systems Inc.,2024-03-28,2024-04-01,USD,13881407.15,1.0,13881407.15
+JE-10241,F06,Capital call,Investment,Investment in Kelpie Dental Group Inc.,2024-04-03,2024-04-03,USD,9715340.23,1.0,9715340.23
+JE-10242,F04,Capital call,Management fee,Management fee Q2 2024,2024-04-12,2024-04-12,USD,875000.0,1.0,875000.0
+JE-10243,F05,Capital call,Management fee,Management fee Q2 2024,2024-04-12,2024-04-12,USD,456676.44,1.0,456676.44
+JE-10244,F06,Capital call,Management fee,Management fee Q2 2024,2024-04-12,2024-04-12,USD,875000.0,1.0,875000.0
+JE-10245,F08,Capital call,Management fee,Management fee Q2 2024,2024-04-12,2024-04-12,GBP,318750.0,1.29991749,414348.7
+JE-10246,F10,Capital call,Management fee,Management fee Q2 2024,2024-04-12,2024-04-12,USD,656250.0,1.0,656250.0
+JE-10247,F02,Capital call,Management fee,Management fee Q2 2024,2024-04-12,2024-04-15,USD,398437.5,1.0,398437.5
+JE-10248,F01,Capital call,Management fee,Management fee Q2 2024,2024-04-12,2024-04-16,EUR,257586.4,1.17222758,301949.88
+JE-10249,F03,Capital call,Management fee,Management fee Q2 2024,2024-04-12,2024-04-16,USD,796875.0,1.0,796875.0
+JE-10250,F07,Capital call,Management fee,Management fee Q2 2024,2024-04-12,2024-04-16,EUR,656250.0,1.17222758,769274.35
+JE-10251,F09,Capital call,Management fee,Management fee Q2 2024,2024-04-12,2024-04-16,JPY,109375000.0,0.0063971,699682.81
+JE-10252,F03,Distribution,Exit proceeds,Sale of Oakhurst Wealth Inc.,2024-04-18,2024-04-19,USD,106631671.87,1.0,106631671.87
+JE-10253,F08,Distribution,Exit proceeds,Sale of Eastwick Insurance Services Ltd,2024-04-17,2024-04-19,GBP,10471716.68,1.28527623,13459048.54
+JE-10254,F05,Distribution,Exit proceeds,Sale of Halcyon Data Systems Inc.,2024-04-23,2024-04-25,USD,188931037.21,1.0,188931037.21
+JE-10255,F09,Capital call,Investment,Investment in Fairhaven Lending K.K.,2024-04-29,2024-04-30,JPY,4989235826.99,0.00628801,31372364.77
+JE-10256,F05,Capital call,Management fee,Management fee Q3 2024,2024-07-12,2024-07-12,USD,296197.45,1.0,296197.45
+JE-10257,F08,Capital call,Management fee,Management fee Q3 2024,2024-07-12,2024-07-12,GBP,294676.68,1.32343334,389984.94
+JE-10258,F03,Capital call,Management fee,Management fee Q3 2024,2024-07-12,2024-07-15,USD,646820.54,1.0,646820.54
+JE-10259,F04,Capital call,Management fee,Management fee Q3 2024,2024-07-12,2024-07-15,USD,875000.0,1.0,875000.0
+JE-10260,F06,Capital call,Management fee,Management fee Q3 2024,2024-07-12,2024-07-15,USD,875000.0,1.0,875000.0
+JE-10261,F07,Capital call,Management fee,Management fee Q3 2024,2024-07-12,2024-07-15,EUR,656250.0,1.16277636,763071.99
+JE-10262,F10,Capital call,Management fee,Management fee Q3 2024,2024-07-12,2024-07-15,USD,656250.0,1.0,656250.0
+JE-10263,F01,Capital call,Management fee,Management fee Q3 2024,2024-07-12,2024-07-16,EUR,257586.4,1.16277636,299515.38
+JE-10264,F02,Capital call,Management fee,Management fee Q3 2024,2024-07-12,2024-07-16,USD,398437.5,1.0,398437.5
+JE-10265,F09,Capital call,Management fee,Management fee Q3 2024,2024-07-12,2024-07-16,JPY,109375000.0,0.00636001,695626.09
+JE-10266,F07,Capital call,Investment,Investment in Pinecrest Testing SAS,2024-07-31,2024-08-02,EUR,5726984.99,1.16961676,6698377.63
+JE-10267,F10,Capital call,Investment,Investment in Kingsmere Analytics Inc.,2024-08-05,2024-08-06,USD,42029661.31,1.0,42029661.31
+JE-10268,F02,Capital call,Management fee,Management fee Q4 2024,2024-10-14,2024-10-14,USD,398437.5,1.0,398437.5
+JE-10269,F04,Capital call,Management fee,Management fee Q4 2024,2024-10-14,2024-10-14,USD,875000.0,1.0,875000.0
+JE-10270,F05,Capital call,Management fee,Management fee Q4 2024,2024-10-14,2024-10-14,USD,296197.45,1.0,296197.45
+JE-10271,F06,Capital call,Management fee,Management fee Q4 2024,2024-10-14,2024-10-15,USD,875000.0,1.0,875000.0
+JE-10272,F08,Capital call,Management fee,Management fee Q4 2024,2024-10-14,2024-10-15,GBP,294676.68,1.29985199,383036.07
+JE-10273,F10,Capital call,Management fee,Management fee Q4 2024,2024-10-14,2024-10-15,USD,656250.0,1.0,656250.0
+JE-10274,F01,Capital call,Management fee,Management fee Q4 2024,2024-10-14,2024-10-16,EUR,257586.4,1.20449775,310262.24
+JE-10275,F03,Capital call,Management fee,Management fee Q4 2024,2024-10-14,2024-10-16,USD,646820.54,1.0,646820.54
+JE-10276,F07,Capital call,Management fee,Management fee Q4 2024,2024-10-14,2024-10-16,EUR,656250.0,1.20449775,790451.65
+JE-10277,F09,Capital call,Management fee,Management fee Q4 2024,2024-10-14,2024-10-16,JPY,109375000.0,0.00658839,720605.16
+JE-10278,F10,Capital call,Investment,Investment in Quayside Software Inc.,2024-12-03,2024-12-04,USD,6835045.11,1.0,6835045.11
+JE-10279,F07,Capital call,Investment,Investment in Upland Fund Services S.p.A.,2025-01-10,2025-01-10,EUR,16273020.49,1.1773656,19159294.53
+JE-10280,F02,Capital call,Management fee,Management fee Q1 2025,2025-01-14,2025-01-14,USD,398437.5,1.0,398437.5
+JE-10281,F03,Capital call,Management fee,Management fee Q1 2025,2025-01-14,2025-01-14,USD,646820.54,1.0,646820.54
+JE-10282,F05,Capital call,Management fee,Management fee Q1 2025,2025-01-14,2025-01-15,USD,296197.45,1.0,296197.45
+JE-10283,F06,Capital call,Management fee,Management fee Q1 2025,2025-01-14,2025-01-15,USD,875000.0,1.0,875000.0
+JE-10284,F10,Capital call,Management fee,Management fee Q1 2025,2025-01-14,2025-01-15,USD,656250.0,1.0,656250.0
+JE-10285,F01,Capital call,Management fee,Management fee Q1 2025,2025-01-14,2025-01-16,EUR,257586.4,1.16604636,300357.68
+JE-10286,F04,Capital call,Management fee,Management fee Q1 2025,2025-01-14,2025-01-16,USD,531250.0,1.0,531250.0
+JE-10287,F07,Capital call,Management fee,Management fee Q1 2025,2025-01-14,2025-01-16,EUR,656250.0,1.16604636,765217.92
+JE-10288,F08,Capital call,Management fee,Management fee Q1 2025,2025-01-14,2025-01-16,GBP,294676.68,1.33235745,392614.67
+JE-10289,F09,Capital call,Management fee,Management fee Q1 2025,2025-01-14,2025-01-16,JPY,109375000.0,0.00695845,761080.47
+JE-10290,F01,Capital call,Management fee,Management fee Q2 2025,2025-04-14,2025-04-14,EUR,257586.4,1.17755362,303321.8
+JE-10291,F03,Capital call,Management fee,Management fee Q2 2025,2025-04-14,2025-04-14,USD,646820.54,1.0,646820.54
+JE-10292,F04,Capital call,Management fee,Management fee Q2 2025,2025-04-14,2025-04-14,USD,531250.0,1.0,531250.0
+JE-10293,F05,Capital call,Management fee,Management fee Q2 2025,2025-04-14,2025-04-14,USD,296197.45,1.0,296197.45
+JE-10294,F07,Capital call,Management fee,Management fee Q2 2025,2025-04-14,2025-04-14,EUR,656250.0,1.17755362,772769.56
+JE-10295,F02,Capital call,Management fee,Management fee Q2 2025,2025-04-14,2025-04-15,USD,398437.5,1.0,398437.5
+JE-10296,F06,Capital call,Management fee,Management fee Q2 2025,2025-04-14,2025-04-15,USD,875000.0,1.0,875000.0
+JE-10297,F08,Capital call,Management fee,Management fee Q2 2025,2025-04-14,2025-04-15,GBP,294676.68,1.39679016,411601.49
+JE-10298,F10,Capital call,Management fee,Management fee Q2 2025,2025-04-14,2025-04-15,USD,656250.0,1.0,656250.0
+JE-10299,F09,Capital call,Management fee,Management fee Q2 2025,2025-04-14,2025-04-16,JPY,109375000.0,0.00717271,784515.16
+JE-10300,F09,Capital call,Investment,Investment in Orchid Dental Group K.K.,2025-04-18,2025-04-18,JPY,5515336304.14,0.00708643,39084044.65
+JE-10301,F02,Distribution,Exit proceeds,Sale of Rookwood Wealth Inc.,2025-04-21,2025-04-21,USD,28990395.98,1.0,28990395.98
+JE-10302,F02,Distribution,Exit proceeds,Sale of Corvid Foods Inc.,2025-04-23,2025-04-23,USD,16675388.7,1.0,16675388.7
+JE-10303,F01,Distribution,Exit proceeds,Sale of Rowan Industrial Services S.p.A.,2025-04-24,2025-04-28,EUR,34927170.12,1.16291224,40617233.64
+JE-10304,F01,Distribution,Exit proceeds,Sale of Rowan Industrial Services S.p.A.,2025-04-24,2025-05-04,EUR,34927170.12,1.16291224,40617233.64
+JE-10305,F03,Capital call,Management fee,Management fee Q3 2025,2025-07-14,2025-07-14,USD,646820.54,1.0,646820.54
+JE-10306,F05,Capital call,Management fee,Management fee Q3 2025,2025-07-14,2025-07-14,USD,296197.45,1.0,296197.45
+JE-10307,F09,Capital call,Management fee,Management fee Q3 2025,2025-07-14,2025-07-14,JPY,109375000.0,0.00682026,745965.94
+JE-10308,F04,Capital call,Management fee,Management fee Q3 2025,2025-07-14,2025-07-15,USD,531250.0,1.0,531250.0
+JE-10309,F07,Capital call,Management fee,Management fee Q3 2025,2025-07-14,2025-07-15,EUR,656250.0,1.14894722,753996.61
+JE-10310,F10,Capital call,Management fee,Management fee Q3 2025,2025-07-14,2025-07-15,USD,656250.0,1.0,656250.0
+JE-10311,F01,Capital call,Management fee,Management fee Q3 2025,2025-07-14,2025-07-16,EUR,221031.15,1.14894722,253953.13
+JE-10312,F02,Capital call,Management fee,Management fee Q3 2025,2025-07-14,2025-07-16,USD,317026.97,1.0,317026.97
+JE-10313,F06,Capital call,Management fee,Management fee Q3 2025,2025-07-14,2025-07-16,USD,875000.0,1.0,875000.0
+JE-10314,F08,Capital call,Management fee,Management fee Q3 2025,2025-07-14,2025-07-16,GBP,294676.68,1.51152941,445412.47
+JE-10315,F03,Capital call,Management fee,Management fee Q4 2025,2025-10-14,2025-10-14,USD,646820.54,1.0,646820.54
+JE-10316,F06,Capital call,Management fee,Management fee Q4 2025,2025-10-14,2025-10-14,USD,875000.0,1.0,875000.0
+JE-10317,F01,Capital call,Management fee,Management fee Q4 2025,2025-10-14,2025-10-15,EUR,221031.15,1.17047437,258711.3
+JE-10318,F02,Capital call,Management fee,Management fee Q4 2025,2025-10-14,2025-10-15,USD,317026.97,1.0,317026.97
+JE-10319,F07,Capital call,Management fee,Management fee Q4 2025,2025-10-14,2025-10-15,EUR,656250.0,1.17047437,768123.81
+JE-10320,F09,Capital call,Management fee,Management fee Q4 2025,2025-10-14,2025-10-15,JPY,109375000.0,0.00744877,814709.22
+JE-10321,F04,Capital call,Management fee,Management fee Q4 2025,2025-10-14,2025-10-16,USD,531250.0,1.0,531250.0
+JE-10322,F05,Capital call,Management fee,Management fee Q4 2025,2025-10-14,2025-10-16,USD,296197.45,1.0,296197.45
+JE-10323,F08,Capital call,Management fee,Management fee Q4 2025,2025-10-14,2025-10-16,GBP,294676.68,1.52786957,450227.53
+JE-10324,F10,Capital call,Management fee,Management fee Q4 2025,2025-10-14,2025-10-16,USD,656250.0,1.0,656250.0
+JE-10325,F01,Distribution,Exit proceeds,Sale of Alba Retail B.V.,2025-10-29,2025-10-30,EUR,44635239.37,1.16445633,51975787.03
+JE-10326,F04,Distribution,Exit proceeds,Sale of Aster Industrial Services Pvt. Ltd.,2025-11-03,2025-11-05,USD,30659825.74,1.0,30659825.74
+JE-10327,F04,Distribution,Exit proceeds,Sale of Zephyr Wealth JSC,2025-11-05,2025-11-06,USD,45153653.2,1.0,45153653.2
+JE-10328,F09,Capital call,Investment,Investment in Ironwood Credit K.K.,2025-11-06,2025-11-10,JPY,2145451635.19,0.00755437,16207535.47
+JE-10329,F10,Capital call,Investment,Investment in Pallas Software Ltd,2025-11-13,2025-11-17,USD,8874158.62,1.0,8874158.62
+JE-10330,F06,Distribution,Exit proceeds,Sale of Galloway Vision Care Inc.,2025-11-25,2025-11-25,USD,70498909.41,1.0,70498909.41
+JE-10331,F10,Capital call,Investment,Investment in Juniper Cloud Ltd,2026-01-01,2026-01-01,USD,35927181.41,1.0,35927181.41
+JE-10332,F06,Capital call,Investment,Investment in Nimbus Medical Devices Inc.,2026-01-02,2026-01-05,USD,12129350.94,1.0,12129350.94
+JE-10333,F03,Capital call,Management fee,Management fee Q1 2026,2026-01-14,2026-01-14,USD,646820.54,1.0,646820.54
+JE-10334,F04,Capital call,Management fee,Management fee Q1 2026,2026-01-14,2026-01-14,USD,320943.78,1.0,320943.78
+JE-10335,F08,Capital call,Management fee,Management fee Q1 2026,2026-01-14,2026-01-14,GBP,294676.68,1.52686787,449932.35
+JE-10336,F02,Capital call,Management fee,Management fee Q1 2026,2026-01-14,2026-01-15,USD,317026.97,1.0,317026.97
+JE-10337,F05,Capital call,Management fee,Management fee Q1 2026,2026-01-14,2026-01-15,USD,296197.45,1.0,296197.45
+JE-10338,F07,Capital call,Management fee,Management fee Q1 2026,2026-01-14,2026-01-15,EUR,398437.5,1.14133717,454751.53
+JE-10339,F09,Capital call,Management fee,Management fee Q1 2026,2026-01-14,2026-01-15,JPY,109375000.0,0.00742052,811619.38
+JE-10340,F10,Capital call,Management fee,Management fee Q1 2026,2026-01-14,2026-01-15,USD,656250.0,1.0,656250.0
+JE-10341,F01,Capital call,Management fee,Management fee Q1 2026,2026-01-14,2026-01-16,EUR,142807.83,1.14133717,162991.88
+JE-10342,F06,Capital call,Management fee,Management fee Q1 2026,2026-01-14,2026-01-16,USD,407659.3,1.0,407659.3
+JE-10343,F07,Distribution,Exit proceeds,Sale of Foxglove Industrial Services B.V.,2026-02-25,2026-02-25,EUR,23037038.96,1.19254868,27472790.4
+JE-10344,F03,Distribution,Exit proceeds,Sale of Sable Credit Inc.,2026-03-09,2026-03-11,USD,150642346.12,1.0,150642346.12
+JE-10345,F02,Capital call,Management fee,Management fee Q2 2026,2026-04-14,2026-04-14,USD,317026.97,1.0,317026.97
+JE-10346,F03,Capital call,Management fee,Management fee Q2 2026,2026-04-14,2026-04-14,USD,472902.63,1.0,472902.63
+JE-10347,F01,Capital call,Management fee,Management fee Q2 2026,2026-04-14,2026-04-15,EUR,142807.83,1.17742445,168145.43
+JE-10348,F05,Capital call,Management fee,Management fee Q2 2026,2026-04-14,2026-04-15,USD,296197.45,1.0,296197.45
+JE-10349,F06,Capital call,Management fee,Management fee Q2 2026,2026-04-14,2026-04-15,USD,407659.3,1.0,407659.3
+JE-10350,F08,Capital call,Management fee,Management fee Q2 2026,2026-04-14,2026-04-15,GBP,294676.68,1.52205811,448515.03
+JE-10351,F09,Capital call,Management fee,Management fee Q2 2026,2026-04-14,2026-04-15,JPY,109375000.0,0.00827285,904842.97
+JE-10352,F10,Capital call,Management fee,Management fee Q2 2026,2026-04-14,2026-04-15,USD,656250.0,1.0,656250.0
+JE-10353,F04,Capital call,Management fee,Management fee Q2 2026,2026-04-14,2026-04-16,USD,320943.78,1.0,320943.78
+JE-10354,F07,Capital call,Management fee,Management fee Q2 2026,2026-04-14,2026-04-16,EUR,369557.0,1.17742445,435125.45
+JE-10355,F08,Distribution,Exit proceeds,Sale of Westbrook Medical Devices Ltd,2026-04-16,2026-04-16,GBP,18101582.4,1.52220918,27554394.9
+JE-10356,F05,Capital call,Management fee,Management fee Q3 2026,2026-07-14,2026-07-14,USD,296197.45,1.0,296197.45
+JE-10357,F06,Capital call,Management fee,Management fee Q3 2026,2026-07-14,2026-07-14,USD,407659.3,1.0,407659.3
+JE-10358,F07,Capital call,Management fee,Management fee Q3 2026,2026-07-14,2026-07-14,EUR,369557.0,1.26601389,467864.3
+JE-10359,F02,Capital call,Management fee,Management fee Q3 2026,2026-07-14,2026-07-15,USD,317026.97,1.0,317026.97
+JE-10360,F04,Capital call,Management fee,Management fee Q3 2026,2026-07-14,2026-07-15,USD,320943.78,1.0,320943.78
+JE-10361,F08,Capital call,Management fee,Management fee Q3 2026,2026-07-14,2026-07-15,GBP,273903.38,1.60607198,439908.54
+JE-10362,F09,Capital call,Management fee,Management fee Q3 2026,2026-07-14,2026-07-15,JPY,109375000.0,0.00752766,823337.81
+JE-10363,F10,Capital call,Management fee,Management fee Q3 2026,2026-07-14,2026-07-15,USD,656250.0,1.0,656250.0
+JE-10364,F01,Capital call,Management fee,Management fee Q3 2026,2026-07-14,2026-07-16,EUR,142807.83,1.26601389,180796.7
+JE-10365,F03,Capital call,Management fee,Management fee Q3 2026,2026-07-14,2026-07-16,USD,472902.63,1.0,472902.63
+JE-10366,F05,Distribution,Exit proceeds,Sale of Lumen Components Inc.,2026-09-02,2026-09-04,USD,91451695.24,1.0,91451695.24

@@ -1,0 +1,17 @@
+check,source,rule,failures,result,explained_by
+statement_unique,Manager reports,One statement per fund and quarter,0,Pass,
+statement_adds_up,Manager reports,Closing NAV = opening + contributions - distributions - fees + gains,0,Pass,
+statement_rolls_forward,Manager reports,Opening NAV equals the previous quarter's closing NAV,0,Pass,
+statement_received,Manager reports,Every fund has a statement for every quarter since first close,1,Fail,Missing manager report
+holding_mapped,Manager reports,Every unrealised company has an internal ID in the cross-reference,5,Fail,Renamed company ID
+values_not_negative,Manager reports,"Fair values, cost and NAV are not negative",0,Pass,
+nav_currency,Internal system,Internal NAV is held in the fund's currency,1,Fail,Currency mismatch
+nav_as_of,Internal system,"Internal NAV is as of the period end, unless flagged as an estimate",1,Fail,As-of date mismatch
+nav_usd_consistent,Internal system,USD NAV = local NAV x stored FX rate,0,Pass,
+company_name_unique,Internal system,One company record per normalised name within a fund,1,Fail,Duplicate company record
+holding_unique,Internal system,One holding per company and quarter,0,Pass,
+journal_unique,Accounting ledger,Journal IDs are unique,0,Pass,
+entry_not_repeated,Accounting ledger,"No entry repeats another (fund, type, description, value date, amount)",1,Fail,Duplicate cash flow booking
+amount_positive,Accounting ledger,Amounts and FX rates are positive; booked on or after value date,0,Pass,
+usd_consistent,Accounting ledger,USD amount = local amount x FX rate,0,Pass,
+quarter_ends,All sources,Period ends are calendar quarter ends,0,Pass,

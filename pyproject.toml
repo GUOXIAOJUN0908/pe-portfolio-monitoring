@@ -1,0 +1,10 @@
+[project]
+name = "pe-portfolio-monitoring"
+version = "1.0.0"
+description = "Private equity portfolio monitoring on simulated data: three-way reconciliation of manager reports, an internal portfolio system and an accounting ledger, portfolio metrics and a quarterly update, in DuckDB SQL and Python"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["ignore:.* deprecated - use .*"]

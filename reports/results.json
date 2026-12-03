@@ -1,0 +1,505 @@
+{
+  "period_end": "2026-09-30",
+  "portfolio": {
+    "commitment_usd": 2056741601.1,
+    "paid_in_usd": 1888341603.12,
+    "distributed_usd": 1307679520.69,
+    "nav_usd": 1716741486.797775,
+    "unfunded_usd": 90297970.288859,
+    "dpi": 0.692502,
+    "rvpi": 0.909127,
+    "tvpi": 1.601628,
+    "irr": 0.114965,
+    "gross_moic": 1.953486
+  },
+  "previous_quarter": {
+    "commitment_usd": 2069865504.0,
+    "paid_in_usd": 1883958715.64,
+    "distributed_usd": 1216227825.45,
+    "nav_usd": 1768153037.960029,
+    "unfunded_usd": 95168948.857695,
+    "dpi": 0.64557,
+    "rvpi": 0.938531,
+    "tvpi": 1.584101,
+    "irr": 0.115928,
+    "gross_moic": 1.912259
+  },
+  "nav_bridge": {
+    "nav_begin_usd": 1768153037.960029,
+    "contributions_usd": 4380109.70403,
+    "distributions_usd": -91451695.24,
+    "valuation_usd": 48526368.391608,
+    "fx_usd": -12866334.017892,
+    "nav_end_usd": 1716741486.797775,
+    "paid_in_usd": 1888341603.12,
+    "distributed_usd": 1307679520.69,
+    "dpi": 0.692502,
+    "tvpi": 1.601628,
+    "irr": 0.114965
+  },
+  "funds": {
+    "F01": {
+      "fund_name": "Alder Ridge Europe III",
+      "currency": "EUR",
+      "nav_basis": "Manager statement",
+      "paid_in_usd": 217349866.55,
+      "distributed_usd": 414990234.68,
+      "nav_usd": 106348595.943589,
+      "dpi": 1.909319,
+      "rvpi": 0.489297,
+      "tvpi": 2.398616,
+      "tvpi_local": 2.371684,
+      "irr": 0.183491,
+      "irr_local": 0.184263,
+      "gross_moic": 3.121189,
+      "valuation_pct": -0.036913
+    },
+    "F02": {
+      "fund_name": "Kestrel Growth Fund II",
+      "currency": "USD",
+      "nav_basis": "Manager statement",
+      "paid_in_usd": 144600759.86,
+      "distributed_usd": 45665784.68,
+      "nav_usd": 158772337.23,
+      "dpi": 0.315806,
+      "rvpi": 1.098005,
+      "tvpi": 1.413811,
+      "tvpi_local": 1.413811,
+      "irr": 0.076972,
+      "irr_local": 0.076972,
+      "gross_moic": 1.766413,
+      "valuation_pct": 0.057103
+    },
+    "F03": {
+      "fund_name": "Granite Peak Partners V",
+      "currency": "USD",
+      "nav_basis": "Manager statement",
+      "paid_in_usd": 291504799.05,
+      "distributed_usd": 257274017.99,
+      "nav_usd": 274911679.48,
+      "dpi": 0.882572,
+      "rvpi": 0.943078,
+      "tvpi": 1.82565,
+      "tvpi_local": 1.82565,
+      "irr": 0.116009,
+      "irr_local": 0.116009,
+      "gross_moic": 2.359339,
+      "valuation_pct": 0.07982
+    },
+    "F04": {
+      "fund_name": "Lanternfield Asia Fund III",
+      "currency": "USD",
+      "nav_basis": "Roll-forward estimate",
+      "paid_in_usd": 190587831.34,
+      "distributed_usd": 75813478.94,
+      "nav_usd": 138554657.8,
+      "dpi": 0.397788,
+      "rvpi": 0.726986,
+      "tvpi": 1.124773,
+      "tvpi_local": 1.124773,
+      "irr": 0.030611,
+      "irr_local": 0.030611,
+      "gross_moic": 1.325338,
+      "valuation_pct": 0.0
+    },
+    "F05": {
+      "fund_name": "Copperleaf Capital Partners IV",
+      "currency": "USD",
+      "nav_basis": "Manager statement",
+      "paid_in_usd": 244603453.96,
+      "distributed_usd": 374950861.15,
+      "nav_usd": 94986429.53,
+      "dpi": 1.532893,
+      "rvpi": 0.388328,
+      "tvpi": 1.921221,
+      "tvpi_local": 1.921221,
+      "irr": 0.114584,
+      "irr_local": 0.114584,
+      "gross_moic": 2.512662,
+      "valuation_pct": 0.012317
+    },
+    "F06": {
+      "fund_name": "Ironbark Healthcare Fund II",
+      "currency": "USD",
+      "nav_basis": "Manager statement",
+      "paid_in_usd": 188722977.9,
+      "distributed_usd": 70498909.41,
+      "nav_usd": 151721802.12,
+      "dpi": 0.373558,
+      "rvpi": 0.803939,
+      "tvpi": 1.177497,
+      "tvpi_local": 1.177497,
+      "irr": 0.047792,
+      "irr_local": 0.047792,
+      "gross_moic": 1.388261,
+      "valuation_pct": -0.03404
+    },
+    "F07": {
+      "fund_name": "Saltmarsh European Mid-Market II",
+      "currency": "EUR",
+      "nav_basis": "Manager statement",
+      "paid_in_usd": 160927968.39,
+      "distributed_usd": 27472790.4,
+      "nav_usd": 235838865.167842,
+      "dpi": 0.170715,
+      "rvpi": 1.465493,
+      "tvpi": 1.636208,
+      "tvpi_local": 1.494623,
+      "irr": 0.151884,
+      "irr_local": 0.121751,
+      "gross_moic": 1.832408,
+      "valuation_pct": -0.005031
+    },
+    "F08": {
+      "fund_name": "Tidewater UK Fund VI",
+      "currency": "GBP",
+      "nav_basis": "Manager statement",
+      "paid_in_usd": 151897048.9,
+      "distributed_usd": 41013443.44,
+      "nav_usd": 186509216.991072,
+      "dpi": 0.270008,
+      "rvpi": 1.227866,
+      "tvpi": 1.497874,
+      "tvpi_local": 1.309188,
+      "irr": 0.091274,
+      "irr_local": 0.060261,
+      "gross_moic": 1.607549,
+      "valuation_pct": 0.074993
+    },
+    "F09": {
+      "fund_name": "Marrowstone Japan Fund II",
+      "currency": "JPY",
+      "nav_basis": "Manager statement",
+      "paid_in_usd": 160803147.17,
+      "distributed_usd": 0.0,
+      "nav_usd": 219246629.805272,
+      "dpi": 0.0,
+      "rvpi": 1.363447,
+      "tvpi": 1.363447,
+      "tvpi_local": 1.251994,
+      "irr": 0.129041,
+      "irr_local": 0.091764,
+      "gross_moic": 1.470041,
+      "valuation_pct": 0.033516
+    },
+    "F10": {
+      "fund_name": "Quillfeather Technology Growth I",
+      "currency": "USD",
+      "nav_basis": "Manager statement",
+      "paid_in_usd": 137343750.0,
+      "distributed_usd": 0.0,
+      "nav_usd": 149851272.73,
+      "dpi": 0.0,
+      "rvpi": 1.091067,
+      "tvpi": 1.091067,
+      "tvpi_local": 1.091067,
+      "irr": 0.046432,
+      "irr_local": 0.046432,
+      "gross_moic": 1.219412,
+      "valuation_pct": 0.05022
+    }
+  },
+  "sectors": {
+    "Technology": {
+      "lp_value_usd": 545160354.560313,
+      "companies": 11,
+      "share": 0.293422,
+      "value_change": 0.123913,
+      "value_change_usd": 53873238.261188
+    },
+    "Financial Services": {
+      "lp_value_usd": 509563763.232067,
+      "companies": 9,
+      "share": 0.274262,
+      "value_change": 0.106862,
+      "value_change_usd": 42456948.352961
+    },
+    "Healthcare": {
+      "lp_value_usd": 490345710.917445,
+      "companies": 12,
+      "share": 0.263919,
+      "value_change": -0.044118,
+      "value_change_usd": -22631466.269993
+    },
+    "Industrials": {
+      "lp_value_usd": 187208815.449557,
+      "companies": 6,
+      "share": 0.100761,
+      "value_change": 0.053658,
+      "value_change_usd": 8462023.539916
+    },
+    "Consumer": {
+      "lp_value_usd": 125663580.695753,
+      "companies": 3,
+      "share": 0.067636,
+      "value_change": -0.159539,
+      "value_change_usd": -23853949.469545
+    }
+  },
+  "watchlist": [
+    {
+      "company": "Brightwater Clinics Inc.",
+      "fund_id": "F06",
+      "fund_name": "Ironbark Healthcare Fund II",
+      "sector": "Healthcare",
+      "lp_value_usd": 27992225.16489,
+      "value_change": 0.0,
+      "ebitda_yoy": -0.214253,
+      "leverage": 2.542064,
+      "flags": "EBITDA -21% year on year; Value unchanged while EBITDA fell"
+    },
+    {
+      "company": "Larkspur Brands SAS",
+      "fund_id": "F07",
+      "fund_name": "Saltmarsh European Mid-Market II",
+      "sector": "Consumer",
+      "lp_value_usd": 15662127.836874,
+      "value_change": -0.39999,
+      "ebitda_yoy": -0.18064,
+      "leverage": 3.710616,
+      "flags": "Value -40% in the quarter; EBITDA -18% year on year"
+    }
+  ],
+  "reconciliation": {
+    "breaks": 23,
+    "unexplained": 0,
+    "issues": [
+      {
+        "category": "Duplicate cash flow booking",
+        "fund_id": "F01",
+        "fund_name": "Alder Ridge Europe III",
+        "owner": "Fund accounting",
+        "action": "Reverse the duplicate journal",
+        "status": "Action needed",
+        "breaks": 1,
+        "lp_impact_usd": 40470822.16264,
+        "periods": "Q2 2025"
+      },
+      {
+        "category": "Renamed company ID",
+        "fund_id": "F03",
+        "fund_name": "Granite Peak Partners V",
+        "owner": "Reference data team",
+        "action": "Add the manager's new company ID to the cross-reference and record the name change",
+        "status": "Action needed",
+        "breaks": 5,
+        "lp_impact_usd": 0.0,
+        "periods": "Q3 2025 to Q3 2026"
+      },
+      {
+        "category": "Cut-off timing difference",
+        "fund_id": "F06",
+        "fund_name": "Ironbark Healthcare Fund II",
+        "owner": "Fund accounting",
+        "action": "No correction: the difference reverses in the next quarter",
+        "status": "Cleared",
+        "breaks": 2,
+        "lp_impact_usd": 12129350.94,
+        "periods": "Q4 2025 to Q1 2026"
+      },
+      {
+        "category": "Stale internal valuation",
+        "fund_id": "F09",
+        "fund_name": "Marrowstone Japan Fund II",
+        "owner": "Portfolio data team",
+        "action": "Reload the quarter's company valuations from the manager report",
+        "status": "Action needed",
+        "breaks": 4,
+        "lp_impact_usd": 11862013.125651,
+        "periods": "Q4 2025"
+      },
+      {
+        "category": "As-of date mismatch",
+        "fund_id": "F02",
+        "fund_name": "Kestrel Growth Fund II",
+        "owner": "Portfolio data team",
+        "action": "Load the quarter's manager statement in place of the rolled-forward NAV",
+        "status": "Action needed",
+        "breaks": 1,
+        "lp_impact_usd": 1111820.91,
+        "periods": "Q1 2026"
+      },
+      {
+        "category": "Duplicate company record",
+        "fund_id": "F08",
+        "fund_name": "Tidewater UK Fund VI",
+        "owner": "Reference data team",
+        "action": "Merge the duplicate record into the original and remove its holdings",
+        "status": "Action needed",
+        "breaks": 3,
+        "lp_impact_usd": 35379832.399896,
+        "periods": "Q1 2026 to Q3 2026"
+      },
+      {
+        "category": "Currency mismatch",
+        "fund_id": "F07",
+        "fund_name": "Saltmarsh European Mid-Market II",
+        "owner": "Portfolio data team",
+        "action": "Rebook the quarter's NAV and holdings in the fund's currency at the quarter-end rate",
+        "status": "Action needed",
+        "breaks": 6,
+        "lp_impact_usd": 47718905.398848,
+        "periods": "Q2 2026"
+      },
+      {
+        "category": "Missing manager report",
+        "fund_id": "F04",
+        "fund_name": "Lanternfield Asia Fund III",
+        "owner": "Portfolio reporting (COO office)",
+        "action": "Chase the manager; show the NAV as an estimate until the statement arrives",
+        "status": "Waiting for manager",
+        "breaks": 1,
+        "lp_impact_usd": null,
+        "periods": "Q3 2026"
+      },
+      {
+        "category": "Stale manager valuation",
+        "fund_id": "F06",
+        "fund_name": "Ironbark Healthcare Fund II",
+        "owner": "Investment team",
+        "action": "Ask the manager for valuation support; consider a reporting adjustment",
+        "status": "Raise with manager",
+        "breaks": 1,
+        "lp_impact_usd": 6088950.765298,
+        "periods": "Q3 2026"
+      }
+    ],
+    "within_tolerance": {
+      "matched": 412,
+      "nonzero": 168,
+      "max_diff_usd": 122229.108945,
+      "max_rel": 0.000202,
+      "max_residual_usd": 0.004922
+    }
+  },
+  "data_quality": [
+    {
+      "check": "statement_unique",
+      "source": "Manager reports",
+      "rule": "One statement per fund and quarter",
+      "failures": 0,
+      "result": "Pass",
+      "explained_by": ""
+    },
+    {
+      "check": "statement_adds_up",
+      "source": "Manager reports",
+      "rule": "Closing NAV = opening + contributions - distributions - fees + gains",
+      "failures": 0,
+      "result": "Pass",
+      "explained_by": ""
+    },
+    {
+      "check": "statement_rolls_forward",
+      "source": "Manager reports",
+      "rule": "Opening NAV equals the previous quarter's closing NAV",
+      "failures": 0,
+      "result": "Pass",
+      "explained_by": ""
+    },
+    {
+      "check": "statement_received",
+      "source": "Manager reports",
+      "rule": "Every fund has a statement for every quarter since first close",
+      "failures": 1,
+      "result": "Fail",
+      "explained_by": "Missing manager report"
+    },
+    {
+      "check": "holding_mapped",
+      "source": "Manager reports",
+      "rule": "Every unrealised company has an internal ID in the cross-reference",
+      "failures": 5,
+      "result": "Fail",
+      "explained_by": "Renamed company ID"
+    },
+    {
+      "check": "values_not_negative",
+      "source": "Manager reports",
+      "rule": "Fair values, cost and NAV are not negative",
+      "failures": 0,
+      "result": "Pass",
+      "explained_by": ""
+    },
+    {
+      "check": "nav_currency",
+      "source": "Internal system",
+      "rule": "Internal NAV is held in the fund's currency",
+      "failures": 1,
+      "result": "Fail",
+      "explained_by": "Currency mismatch"
+    },
+    {
+      "check": "nav_as_of",
+      "source": "Internal system",
+      "rule": "Internal NAV is as of the period end, unless flagged as an estimate",
+      "failures": 1,
+      "result": "Fail",
+      "explained_by": "As-of date mismatch"
+    },
+    {
+      "check": "nav_usd_consistent",
+      "source": "Internal system",
+      "rule": "USD NAV = local NAV x stored FX rate",
+      "failures": 0,
+      "result": "Pass",
+      "explained_by": ""
+    },
+    {
+      "check": "company_name_unique",
+      "source": "Internal system",
+      "rule": "One company record per normalised name within a fund",
+      "failures": 1,
+      "result": "Fail",
+      "explained_by": "Duplicate company record"
+    },
+    {
+      "check": "holding_unique",
+      "source": "Internal system",
+      "rule": "One holding per company and quarter",
+      "failures": 0,
+      "result": "Pass",
+      "explained_by": ""
+    },
+    {
+      "check": "journal_unique",
+      "source": "Accounting ledger",
+      "rule": "Journal IDs are unique",
+      "failures": 0,
+      "result": "Pass",
+      "explained_by": ""
+    },
+    {
+      "check": "entry_not_repeated",
+      "source": "Accounting ledger",
+      "rule": "No entry repeats another (fund, type, description, value date, amount)",
+      "failures": 1,
+      "result": "Fail",
+      "explained_by": "Duplicate cash flow booking"
+    },
+    {
+      "check": "amount_positive",
+      "source": "Accounting ledger",
+      "rule": "Amounts and FX rates are positive; booked on or after value date",
+      "failures": 0,
+      "result": "Pass",
+      "explained_by": ""
+    },
+    {
+      "check": "usd_consistent",
+      "source": "Accounting ledger",
+      "rule": "USD amount = local amount x FX rate",
+      "failures": 0,
+      "result": "Pass",
+      "explained_by": ""
+    },
+    {
+      "check": "quarter_ends",
+      "source": "All sources",
+      "rule": "Period ends are calendar quarter ends",
+      "failures": 0,
+      "result": "Pass",
+      "explained_by": ""
+    }
+  ]
+}
